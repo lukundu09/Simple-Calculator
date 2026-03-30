@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="calculator.css" />
+    <title>Simple Calculator</title>
+  </head>
+  <body>
+    <h2 class="Simple">Simple Calculator</h2>
+    <input type="text" id="num1" placeholder="First Number" />
+    <input type="text" id="num2" placeholder="Second Number" />
+    <br /><br />
+
+    <button onclick="add()" disabled>Add (+)</button>
+    <button onclick="subtract()" disabled>Subtract (-)</button>
+    <button onclick="multipl()" disabled>Multiply (x)</button>
+    <button onclick="divide()" disabled>Divide (/)</button>
+
+    <h3 id="result">Result:</h3>
+
+    <script src="calculator.js"></script>
+  </body>
+</html>

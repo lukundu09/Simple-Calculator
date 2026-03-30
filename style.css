@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  height: 600px;
+  flex-wrap: wrap;
+  align-content: space-between;
+  background-color: rgb(91, 91, 236);
+  gap: 10px;
+}
+
+div {
+  background-color: antiquewhite;
+}
